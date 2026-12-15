@@ -49,7 +49,7 @@ By making a contribution to this project, I certify that:
 
 This repository contains two Go modules (the main module and
 `tools/mock-fv-ssh-server`); a `go.work` file ties them together for local
-development. Requires Go 1.26.10+.
+development. Requires Go 1.26.12+.
 
 ```bash
 go build ./...
@@ -107,7 +107,7 @@ New source files should carry the standard SPDX header:
 ```go
 // SPDX-License-Identifier: Apache-2.0
 //
-// Copyright 2025-2026 Shaun Murphy
+// Copyright 2025-2026 ncdents, LLC.
 ```
 
 ## Submitting changes

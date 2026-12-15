@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 
-ARG GO_IMAGE=golang:1.26.10-bookworm@sha256:23ce71337b726608afb1bc00986e630a05034a87a87ea1fc2cd1ae5cf33387eb
+ARG GO_IMAGE=golang:1.26.12-bookworm@sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff
 FROM --platform=$BUILDPLATFORM ${GO_IMAGE} AS build
 
 ARG TARGETOS
@@ -28,6 +28,7 @@ ARG CREATED=unknown
 LABEL org.opencontainers.image.title="fv-ssh-unlock" \
       org.opencontainers.image.description="Monitor and unlock FileVault-protected Macs over SSH" \
       org.opencontainers.image.authors="Shaun Murphy (@shoon)" \
+      org.opencontainers.image.vendor="ncdents, LLC." \
       org.opencontainers.image.licenses="Apache-2.0" \
       org.opencontainers.image.source="https://github.com/shoon/fv-ssh-unlock" \
       org.opencontainers.image.version="${VERSION}" \
